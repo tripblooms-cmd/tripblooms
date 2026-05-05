@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | TripBlooms Travel</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="TripBlooms homepage">
+        <img class="brand-logo" src="assets/logo.svg" alt="" width="36" height="36" />
+        <span class="brand-text">
+          <strong>TripBlooms</strong>
+          <small>Travel search &amp; booking</small>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#booking-search">Search</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="contact.html">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Contact us</p>
+        <h1>We're here to help with your trip</h1>
+      </div>
+    </section>
+
+    <section class="page-content container">
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h2>TripBlooms Travel</h2>
+          <p>Email: support@tripblooms.com</p>
+          <p>Hours: Monday to Saturday, 9:00 AM to 6:00 PM</p>
+          <p>For booking questions, use the live search on the homepage. For account or support questions, send us a message and we'll reply by email.</p>
+        </div>
+
+        <form class="quote-form" id="quoteForm">
+          <label class="full">
+            Full Name
+            <input name="name" type="text" placeholder="Your full name" required />
+          </label>
+          <label class="full">
+            Email
+            <input name="email" type="email" placeholder="email@example.com" required />
+          </label>
+          <label class="full">
+            Message
+            <textarea name="message" rows="5" placeholder="How can we help with your trip?" required></textarea>
+          </label>
+          <button class="button primary full" type="submit">Send Message</button>
+          <p class="form-note" id="formNote">We will reply as soon as possible.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/config.js"></script>
+  <script>
+    const contactForm = document.getElementById("quoteForm");
+    const formNote = document.getElementById("formNote");
+
+    contactForm.addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      if (!FORM_ENDPOINT) {
+        formNote.textContent = "Demo submitted successfully. Add your Formspree endpoint in assets/config.js to receive real messages.";
+        contactForm.reset();
+        return;
+      }
+
+      fetch(FORM_ENDPOINT, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: { "Accept": "application/json" }
+      })
+      .then(response => {
+        if (response.ok) {
+          formNote.textContent = "Message sent successfully.";
+          contactForm.reset();
+        } else {
+          formNote.textContent = "There was a problem sending your message.";
+        }
+      })
+      .catch(() => {
+        formNote.textContent = "Network error. Please try again.";
+      });
+    });
+  </script>
+</body>
+</html>

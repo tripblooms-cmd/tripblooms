@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripBlooms Travel | Flights, Hotels & Car Rentals</title>
+  <meta name="description" content="Search flights, hotels, and car rentals worldwide with TripBlooms Travel." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="TripBlooms homepage">
+        <img src="assets/logo.svg" alt="" class="brand-logo" width="36" height="36" />
+        <span class="brand-text">
+          <strong>TripBlooms</strong>
+          <small>Travel search &amp; booking</small>
+        </span>
+      </a>
+
+      <button class="menu-button" id="menuButton" aria-label="Open menu">Menu</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#booking-search">Search</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#featured">Featured</a>
+        <a href="contact.html">Support</a>
+      </div>
+
+      <a class="nav-button" href="#booking-search">Start search</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Independent travel search</p>
+          <h1>Flights and stays, all in one search.</h1>
+          <p class="hero-text">
+            TripBlooms helps you compare live flight, hotel, and travel options worldwide through a clean booking experience built for modern travelers.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button accent" href="#booking-search">Search live offers</a>
+            <a class="button ghost" href="https://trip.tpk.lv/6xyEHHYN" target="_blank" rel="nofollow sponsored noopener noreferrer">Partner deals</a>
+          </div>
+
+          <div class="trust-list" aria-label="Travel site highlights">
+            <div>
+              <span>01</span>
+              <strong>Live travel search</strong>
+            </div>
+            <div>
+              <span>02</span>
+              <strong>Worldwide routes</strong>
+            </div>
+            <div>
+              <span>03</span>
+              <strong>Email support</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="image-stack">
+            <img class="main-image" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80" alt="Tropical beach destination" />
+            <div class="floating-note">
+              <img src="assets/logo.svg" alt="" width="36" height="36" />
+              <div>
+                <span>TripBlooms Travel</span>
+                <strong>Search live flights and hotel options</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-shell container" id="booking-search">
+      <div class="booking-card">
+        <div class="booking-heading">
+          <div>
+            <p class="kicker dark">Live booking search</p>
+            <h2>Search your next trip</h2>
+            <p>Enter your route or destination below to check available travel options.</p>
+          </div>
+          <a class="small-link" href="https://trip.tpk.lv/6xyEHHYN" target="_blank" rel="nofollow sponsored noopener noreferrer">Open partner deals →</a>
+        </div>
+
+        <div class="widget-frame">
+          <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1">
+            (function () {
+              var script = document.createElement("script");
+              script.async = 1;
+              script.type = "module";
+              script.src = "https://tpwgts.com/wl_web/main.js?wl_id=17081";
+              document.head.appendChild(script);
+            })();
+          </script>
+          <div id="tpwl-search"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-shell container">
+      <div class="results-card">
+        <div class="booking-heading compact">
+          <div>
+            <p class="kicker dark">Results</p>
+            <h2>Available options</h2>
+            <p>Search results from the booking tool will appear here.</p>
+          </div>
+        </div>
+
+        <div class="widget-frame results-frame">
+          <div id="tpwl-tickets"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-shell container" id="hotels-cars">
+      <div class="booking-card">
+        <div class="booking-heading">
+          <div>
+            <p class="kicker dark">Also book</p>
+            <h2>Hotels &amp; car rentals</h2>
+            <p>Looking for a place to stay or a car at your destination? Use the quick search below.</p>
+          </div>
+          <a class="small-link" href="https://trip.tpk.lv/6xyEHHYN" target="_blank" rel="nofollow sponsored noopener noreferrer">Open partner deals →</a>
+        </div>
+
+        <div class="extra-booking">
+          <div class="extra-tabs" role="tablist" aria-label="Booking type">
+            <button class="extra-tab active" role="tab" aria-selected="true" data-tab="hotels" id="tab-hotels-extra" type="button">Hotels</button>
+            <button class="extra-tab" role="tab" aria-selected="false" data-tab="cars" id="tab-cars-extra" type="button">Car rentals</button>
+          </div>
+
+          <div class="extra-panel" role="tabpanel" aria-labelledby="tab-hotels-extra" data-panel="hotels">
+            <form class="extra-form" data-product="hotels">
+              <label class="span-2">
+                Destination
+                <input name="destination" type="text" placeholder="City, region, or hotel name" autocomplete="off" required />
+              </label>
+              <label>
+                Check-in
+                <input name="checkin" type="date" required />
+              </label>
+              <label>
+                Check-out
+                <input name="checkout" type="date" required />
+              </label>
+              <label>
+                Guests
+                <select name="guests">
+                  <option value="1">1 guest</option>
+                  <option value="2" selected>2 guests</option>
+                  <option value="3">3 guests</option>
+                  <option value="4">4 guests</option>
+                  <option value="5">5+ guests</option>
+                </select>
+              </label>
+              <label>
+                Rooms
+                <select name="rooms">
+                  <option value="1" selected>1 room</option>
+                  <option value="2">2 rooms</option>
+                  <option value="3">3 rooms</option>
+                  <option value="4">4+ rooms</option>
+                </select>
+              </label>
+              <button class="button accent" type="submit">Search hotels</button>
+            </form>
+          </div>
+
+          <div class="extra-panel" role="tabpanel" aria-labelledby="tab-cars-extra" data-panel="cars" hidden>
+            <form class="extra-form" data-product="cars">
+              <label class="span-2">
+                Pick-up location
+                <input name="pickup" type="text" placeholder="Airport, city, or station" autocomplete="off" required />
+              </label>
+              <label>
+                Pick-up date
+                <input name="pickupDate" type="date" required />
+              </label>
+              <label>
+                Drop-off date
+                <input name="dropoffDate" type="date" required />
+              </label>
+              <label>
+                Pick-up time
+                <input name="pickupTime" type="time" value="10:00" />
+              </label>
+              <label>
+                Driver age
+                <select name="driverAge">
+                  <option value="21-25">21 – 25</option>
+                  <option value="26-65" selected>26 – 65</option>
+                  <option value="66+">66+</option>
+                </select>
+              </label>
+              <button class="button accent" type="submit">Search cars</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="how-it-works">
+      <div class="section-heading">
+        <p class="kicker dark">A simpler travel flow</p>
+        <h2>Search, compare, and continue with confidence.</h2>
+      </div>
+
+      <div class="process-grid">
+        <article>
+          <span>1</span>
+          <h3>Search</h3>
+          <p>Use the live search to enter your origin, destination, dates, and travelers.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>Compare</h3>
+          <p>Review available flight, hotel, or travel options from the booking tool.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>Continue</h3>
+          <p>Proceed through the available booking path or contact support for assistance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured-section" id="featured">
+      <div class="container">
+        <div class="section-heading split">
+          <div>
+            <p class="kicker dark">Featured inspiration</p>
+            <h2>Popular places travelers search for.</h2>
+          </div>
+          <p>Use these as inspiration, then search live availability above for your exact dates and route.</p>
+        </div>
+
+        <div class="destination-grid">
+          <article>
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=80" alt="Tokyo city view" />
+            <div><h3>Tokyo</h3><p>Culture, food, shopping, and city lights.</p></div>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=900&q=80" alt="Palawan beach" />
+            <div><h3>Palawan</h3><p>Island scenery and tropical escapes.</p></div>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="Dubai skyline" />
+            <div><h3>Dubai</h3><p>Luxury stays and modern experiences.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="support-section container">
+      <div class="support-card">
+        <div>
+          <p class="kicker">Need help?</p>
+          <h2>Travel support, when you need it.</h2>
+          <p>Email <a href="mailto:support@tripblooms.com">support@tripblooms.com</a> for questions about using TripBlooms.</p>
+        </div>
+        <a class="button accent" href="contact.html">Contact support</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" alt="" class="brand-logo" width="36" height="36" />
+          <span class="brand-text">
+            <strong>TripBlooms</strong>
+            <small>Travel search &amp; booking</small>
+          </span>
+        </a>
+        <p>Search flights, hotels, and worldwide travel options through TripBlooms Travel.</p>
+      </div>
+
+      <div>
+        <h4>Travel</h4>
+        <a href="#booking-search">Live search</a>
+        <a href="#hotels-cars">Hotels &amp; cars</a>
+        <a href="https://trip.tpk.lv/6xyEHHYN" target="_blank" rel="nofollow sponsored noopener noreferrer">Partner deals</a>
+        <a href="#featured">Featured places</a>
+      </div>
+
+      <div>
+        <h4>Information</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms and Conditions</a>
+        <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const TRIPBLOOMS_PARTNER_LINK = "https://trip.tpk.lv/6xyEHHYN";
+
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+
+    if (menuButton && navLinks) {
+      menuButton.addEventListener("click", function () {
+        navLinks.classList.toggle("open");
+      });
+    }
+
+    const extraTabs = document.querySelectorAll(".extra-tab");
+    const extraPanels = document.querySelectorAll(".extra-panel");
+
+    extraTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        const target = tab.getAttribute("data-tab");
+
+        extraTabs.forEach(function (t) {
+          const active = t === tab;
+          t.classList.toggle("active", active);
+          t.setAttribute("aria-selected", active ? "true" : "false");
+        });
+
+        extraPanels.forEach(function (panel) {
+          const match = panel.getAttribute("data-panel") === target;
+          if (match) {
+            panel.removeAttribute("hidden");
+          } else {
+            panel.setAttribute("hidden", "");
+          }
+        });
+      });
+    });
+
+    document.querySelectorAll(".extra-form").forEach(function (form) {
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const product = form.getAttribute("data-product");
+        const data = new FormData(form);
+        const params = new URLSearchParams({ tb_product: product });
+
+        data.forEach(function (value, key) {
+          if (value !== "") {
+            params.append(key, value);
+          }
+        });
+
+        const url = TRIPBLOOMS_PARTNER_LINK + "?" + params.toString();
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+    });
+  </script>
+</body>
+</html>
